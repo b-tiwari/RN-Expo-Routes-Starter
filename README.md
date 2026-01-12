@@ -2,11 +2,14 @@
 
 A quick starter project for **Expo Router 6.0** (with **React Native's New Architecture** enabled). 
 
-## Idea - an Opinioned Folder structure and a Preconfigured Routing
+## Idea - an Opinioned Folder structure
 
 > Idea or the opinion behind the folder sturcture follwed in this repo is - instead of the subfolders for various code entities (folder like app, components, hooks, assets etc. ) created directly under the initialized project's root folder by `create-expo-app` command, - move and maintain all code  subfolders and files under a single root `src` folder, as generally followed by devs. 
+ 
+ 
 
-> The Repo provides a preconfigured routing that makes sense with all three possible routers implemented - Stack, Tabs and Drawer - based on Expo-routers file-system based routing. This can be changed as per your requirments as needed.
+## Preconfigured Routing w/ Stack, Tabs and Drawer
+> The Repo provides a preconfigured routing that makes sense with all three possible routers implemented - **Stack, Tabs and Drawer(slider)** - based on Expo-routers file-system based routing. This can be changed as per your requirments as needed.
 
 ## Recommended approach to use this repo
 
